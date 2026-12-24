@@ -1,0 +1,1523 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Vika ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #c98799;
+  --dark: #50333e;
+  --cream: #fff9f6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background:
+    linear-gradient(rgba(255,249,246,.48), rgba(255,249,246,.48)),
+    url('https://th.bing.com/th/id/OIP.JXdTJRH6poKhAG9SVepyTwHaEK?w=315&h=180&c=7&r=0&o=7&pid=1.7&rm=3')
+    center center / cover fixed;
+  color: var(--dark);
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .12;
+  z-index: 5;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E");
+}
+
+/* NAVIGATION */
+
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.logo { display: none; }
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 38px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #684653;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 2.5px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: #c98799;
+  transform: translateY(-2px);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 110px 20px 70px;
+  position: relative;
+  background: transparent;
+}
+
+.hero-content { animation: appear 1.5s ease both; }
+
+.eyebrow {
+  letter-spacing: 7px;
+  text-transform: uppercase;
+  font-size: 10px;
+  color: #854b60;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(90px, 17vw, 180px);
+  font-weight: 500;
+  line-height: .9;
+  color: #965366;
+}
+
+.script {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(32px, 5vw, 52px);
+  color: #985b70;
+  margin: 28px 0;
+}
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #65434e;
+  line-height: 2;
+  font-weight: 500;
+}
+
+.main-btn {
+  display: inline-block;
+  margin-top: 42px;
+  padding: 17px 36px;
+  border: 1px solid #bd8998;
+  color: #854d60;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  transition: .4s;
+  background: rgba(255,255,255,.7);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.main-btn:hover {
+  background: #bd8998;
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #bd899833;
+}
+
+.scroll {
+  position: absolute;
+  bottom: 25px;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #65434e;
+  font-weight: 600;
+}
+
+section { padding: 115px 8%; }
+
+/* Единый фон виден на протяжении всей страницы */
+section, footer { background-color: transparent; }
+
+.section-label {
+  text-align: center;
+  color: #985b70;
+  letter-spacing: 5px;
+  font-size: 9px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  text-align: center;
+  font-size: clamp(40px, 7vw, 65px);
+  font-weight: 500;
+  margin-bottom: 55px;
+  color: #583b45;
+}
+
+/* LETTER */
+
+.letter-section {
+  background: rgba(245,233,232,.12);
+  text-align: center;
+}
+
+.envelope {
+  max-width: 520px;
+  min-height: 280px;
+  margin: auto;
+  padding: 55px 35px;
+  background: rgba(255,250,248,.78);
+  border: 1px solid #ead4d4;
+  box-shadow: 0 25px 65px #9b68731c;
+  transition: .5s;
+}
+
+.envelope:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 35px 75px #9b68732a;
+}
+
+.envelope-icon {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.envelope h3 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  font-weight: 400;
+  color: #a66c7b;
+}
+
+.envelope p {
+  font-size: 11px;
+  color: #72545e;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+/* LETTER MODAL */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(39,23,31,.72);
+  backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: .4s ease;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-window {
+  position: relative;
+  width: 100%;
+  max-width: 570px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 55px 45px;
+  background: rgba(255,250,247,.82);
+  border: 1px solid #e8cbd0;
+  box-shadow: 0 30px 100px rgba(0,0,0,.25);
+  transform: translateY(30px) scale(.96);
+  transition: .5s cubic-bezier(.2,.8,.2,1);
+  text-align: center;
+}
+
+.modal-overlay.active .modal-window {
+  transform: translateY(0) scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: #986274;
+  font-size: 35px;
+  cursor: pointer;
+}
+
+.modal-decoration {
+  font-size: 42px;
+  color: #bd8495;
+  margin-bottom: 15px;
+}
+
+.modal-title {
+  font-family: 'Cormorant Garamond', serif;
+  color: #814b5e;
+  font-size: 48px;
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.modal-line {
+  width: 65px;
+  height: 1px;
+  background: #c995a2;
+  margin: 25px auto;
+}
+
+.modal-message {
+  text-align: left;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  line-height: 1.8;
+  color: #503740;
+}
+
+.modal-message p { margin-bottom: 20px; }
+
+.modal-signature {
+  text-align: right;
+  font-family: 'Great Vibes', cursive;
+  color: #985b70;
+  font-size: 31px;
+  margin-top: 30px;
+}
+
+.modal-bottom {
+  margin-top: 40px;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #805c66;
+  font-weight: 600;
+}
+
+/* COMPLIMENTS */
+
+.compliments { background: rgba(255,250,247,.10); }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.card {
+  background: rgba(249,238,238,.78);
+  padding: 45px 25px;
+  text-align: center;
+  transition: .4s;
+  border: 1px solid #f0e2e1;
+}
+
+.card:nth-child(2) { background: rgba(244,233,229,.78); }
+.card:nth-child(3) { background: rgba(247,240,235,.78); }
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 35px #9b68731b;
+}
+
+.card-icon {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 29px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #65414d;
+}
+
+.card p {
+  font-size: 11px;
+  line-height: 2;
+  color: #70545c;
+  font-weight: 500;
+}
+
+/* SURPRISE WHEEL */
+
+.wheel-section {
+  background: rgba(245,233,232,.12);
+  text-align: center;
+}
+
+.wheel-description {
+  max-width: 520px;
+  margin: -25px auto 45px;
+  font-size: 12px;
+  line-height: 2;
+  color: #76535e;
+}
+
+.wheel-wrapper {
+  width: min(390px, 85vw);
+  height: min(390px, 85vw);
+  margin: 0 auto 35px;
+  position: relative;
+  cursor: pointer;
+  filter: drop-shadow(0 15px 25px #9b687322);
+}
+
+.wheel-pointer {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  width: 0;
+  height: 0;
+  border-left: 17px solid transparent;
+  border-right: 17px solid transparent;
+  border-top: 34px solid #98566c;
+}
+
+.wheel {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 9px solid #fffaf7;
+  box-shadow: 0 15px 45px #9b687333;
+  background: conic-gradient(
+    #e9c5cc 0deg 45deg,
+    #f8e8e5 45deg 90deg,
+    #e6c2c8 90deg 135deg,
+    #f7e9e5 135deg 180deg,
+    #e9c5cc 180deg 225deg,
+    #f8e8e5 225deg 270deg,
+    #e6c2c8 270deg 315deg,
+    #f7e9e5 315deg 360deg
+  );
+  transition: transform 5s cubic-bezier(.12,.75,.12,1);
+  overflow: hidden;
+}
+
+.wheel-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 75px;
+  margin-left: -37.5px;
+  margin-top: -13px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #704653;
+  text-align: center;
+  transform:
+    rotate(var(--angle))
+    translateY(-137px)
+    rotate(calc(var(--angle) * -1));
+  pointer-events: none;
+}
+
+.wheel-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 75px;
+  height: 75px;
+  background: rgba(255,250,247,.82);
+  border: 5px solid #d8a9b5;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+  color: #98566c;
+  z-index: 3;
+  box-shadow: 0 3px 12px #50333e22;
+  pointer-events: none;
+}
+
+.wheel-button {
+  margin-top: 5px;
+  min-width: 210px;
+}
+
+.wheel-button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.wheel-result {
+  max-width: 500px;
+  margin: 35px auto 0;
+  padding: 30px;
+  background: rgba(255,250,247,.82);
+  border: 1px solid #ead4d4;
+  box-shadow: 0 15px 40px #9b68731c;
+  opacity: 0;
+  transform: translateY(15px);
+  transition: .5s;
+  visibility: hidden;
+}
+
+.wheel-result.show {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.wheel-result-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.wheel-result h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  color: #98566c;
+  margin-bottom: 10px;
+}
+
+.wheel-result p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #76535e;
+}
+
+.wheel-extra {
+  display: none;
+  margin-top: 22px;
+  padding: 20px;
+  background: rgba(248,238,238,.82);
+  border: 1px dashed #d8a9b5;
+  animation: appear .5s ease;
+}
+
+.wheel-extra.show {
+  display: block;
+}
+
+.wheel-extra p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  color: #704653;
+}
+
+.wheel-extra-button {
+  margin-top: 20px;
+}
+
+/* QUEST */
+
+.quest-section {
+  background: rgba(255,250,247,.10);
+  min-height: 750px;
+  text-align: center;
+}
+
+.quest-container {
+  max-width: 650px;
+  margin: auto;
+  padding: 45px 30px;
+  background: rgba(255,250,247,.82);
+  border: 1px solid #ead4d4;
+  box-shadow: 0 25px 60px #9b68731c;
+}
+
+.quest-progress {
+  height: 5px;
+  background: #f0dfe1;
+  border-radius: 10px;
+  margin-bottom: 35px;
+  overflow: hidden;
+}
+
+.quest-progress-bar {
+  width: 0%;
+  height: 100%;
+  background: #bd8998;
+  transition: .4s;
+}
+
+.quest-number {
+  color: #a56d7e;
+  letter-spacing: 4px;
+  font-size: 10px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.quest-question {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #583b45;
+  margin-bottom: 35px;
+}
+
+.quest-answers {
+  display: grid;
+  gap: 13px;
+}
+
+.quest-answer {
+  width: 100%;
+  padding: 18px;
+  border: 1px solid #ead4d4;
+  background: rgba(255,255,255,.82);
+  color: #65414d;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.quest-answer:hover:not(:disabled) {
+  background: rgba(245,229,231,.9);
+  border-color: #c98799;
+  transform: translateY(-2px);
+}
+
+.quest-answer.selected {
+  background: #bd8998;
+  color: white;
+  border-color: #bd8998;
+}
+
+.quest-answer:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.quest-finish {
+  display: none;
+  animation: appear .8s ease;
+}
+
+.quest-finish h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  color: #98566c;
+  margin: 20px 0;
+}
+
+.quest-finish p {
+  color: #65434e;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.quest-hint {
+  font-size: 10px;
+  color: #896b75;
+  margin-top: 25px;
+}
+
+
+.quest-custom {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  margin-top: 18px;
+  align-items: center;
+}
+
+.quest-custom input {
+  width: 100%;
+  min-width: 0;
+  padding: 15px 17px;
+  border: 1px solid #ead4d4;
+  border-radius: 2px;
+  outline: none;
+  background: rgba(255,255,255,.82);
+  color: #65414d;
+  font: 12px 'Montserrat', sans-serif;
+  transition: .25s;
+}
+
+.quest-custom input:focus {
+  border-color: #c98799;
+  box-shadow: 0 0 0 3px rgba(201,135,153,.12);
+}
+
+.quest-custom .main-btn {
+  margin: 0;
+  padding: 15px 18px;
+  white-space: nowrap;
+  letter-spacing: 1px;
+}
+
+.quest-custom button:disabled { opacity: .5; cursor: default; }
+
+.quest-results {
+  margin: 28px auto 0;
+  padding: 22px;
+  max-width: 520px;
+  text-align: left;
+  background: rgba(255,255,255,.48);
+  border: 1px solid #ead4d4;
+}
+
+.quest-results h4 {
+  margin-bottom: 15px;
+  color: #98566c;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.quest-results p {
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(201,135,153,.18);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.quest-results p:last-child { border-bottom: 0; }
+
+@media (max-width: 600px) {
+  .quest-custom { grid-template-columns: 1fr; }
+  .quest-custom .main-btn { width: 100%; }
+}
+
+/* FINAL */
+
+.final {
+  text-align: center;
+  background: rgba(242,228,227,.12);
+  padding: 130px 20px;
+}
+
+.final h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(45px,8vw,85px);
+  font-weight: 500;
+  color: #a46b7a;
+}
+
+footer {
+  padding: 35px;
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 25px;
+  color: #925a6c;
+  background: rgba(255,250,247,.12);
+}
+
+/* ANIMATIONS */
+
+.petal {
+  position: fixed;
+  top: -30px;
+  pointer-events: none;
+  z-index: 8;
+  animation: fall linear forwards;
+  opacity: .7;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(500deg);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: 1s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* SOFT TRANSITIONS BETWEEN SECTIONS */
+section {
+  position: relative;
+  isolation: isolate;
+  scroll-margin-top: 24px;
+}
+
+/* A gentle fade at the beginning of every chapter */
+section:not(.hero)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(78%, 760px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(160,103,122,.38), transparent);
+  pointer-events: none;
+}
+
+section:not(.hero)::after {
+  content: "♡";
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0 18px;
+  color: #b77e90;
+  background: rgba(255,247,245,.78);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.letter-section,
+.wheel-section {
+  background: linear-gradient(180deg, rgba(255,245,244,.16), rgba(246,226,229,.22), rgba(255,247,245,.12));
+}
+
+.compliments,
+.quest-section {
+  background: linear-gradient(180deg, rgba(255,250,248,.10), rgba(255,239,239,.20), rgba(255,250,248,.10));
+}
+
+.final {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(248,231,231,.12), rgba(242,220,224,.48), rgba(255,245,243,.20));
+}
+
+.final::marker { content: ""; }
+
+/* More graceful entrance as each section appears */
+.reveal {
+  opacity: 0;
+  transform: translateY(34px) scale(.985);
+  filter: blur(5px);
+  transition: opacity .9s ease, transform 1s cubic-bezier(.2,.7,.2,1), filter 1s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+/* Small stagger makes cards arrive one after another */
+.cards .card {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .7s ease, transform .8s cubic-bezier(.2,.7,.2,1), box-shadow .4s ease;
+}
+
+.reveal.visible .cards .card { opacity: 1; transform: translateY(0); }
+.reveal.visible .cards .card:nth-child(2) { transition-delay: .12s; }
+.reveal.visible .cards .card:nth-child(3) { transition-delay: .24s; }
+
+/* Soft glass finish for content blocks */
+.envelope,
+.card,
+.quest-container,
+.wheel-result {
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+}
+
+.card {
+  border-radius: 4px;
+  box-shadow: 0 12px 35px rgba(117,73,87,.07);
+}
+
+.card:hover { box-shadow: 0 22px 42px rgba(117,73,87,.14); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:700px) {
+  nav { padding: 25px 12px; }
+
+  .nav-links { gap: 16px; }
+
+  .nav-links a {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  section { padding: 85px 6%; }
+
+  .cards { grid-template-columns: 1fr; }
+
+  .card { padding: 35px 20px; }
+
+  .hero { min-height: 95vh; }
+
+  .modal-window { padding: 50px 25px 35px; }
+
+  .modal-title { font-size: 39px; }
+
+  .modal-message { font-size: 20px; }
+
+  .quest-container { padding: 35px 18px; }
+
+  .quest-question { font-size: 29px; }
+
+  .wheel-label {
+    transform:
+      rotate(var(--angle))
+      translateY(-31vw)
+      rotate(calc(var(--angle) * -1));
+    font-size: 10px;
+  }
+
+  .wheel-center {
+    width: 65px;
+    height: 65px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-links">
+    <a href="#letter">Письмо</a>
+    <a href="#compliments">Комплименты</a>
+    <a href="#quest">Квест</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">A special little gift</div>
+    <h1>Вика</h1>
+    <div class="script">Этот мир немного прекраснее с тобой...</div>
+    <p class="subtitle">
+      НЕБОЛЬШОЙ САЙТ · БОЛЬШОЕ КОЛИЧЕСТВО ТЕПЛА
+    </p>
+    <a href="#letter" class="main-btn">Открыть сюрприз ♡</a>
+  </div>
+  <div class="scroll">SCROLL TO DISCOVER ↓</div>
+</header>
+
+<section class="letter-section" id="letter">
+  <div class="reveal">
+    <div class="section-label">A little message for you</div>
+    <h2 class="section-title">Несколько слов для тебя</h2>
+
+    <div class="envelope">
+      <div class="envelope-icon">💌</div>
+      <h3>Для тебя, Вика</h3>
+      <p>Здесь кое-что особенное...</p>
+      <button class="main-btn" onclick="openLetter()">
+        Прочитать письмо
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="letterModal" onclick="closeOutside(event)">
+  <div class="modal-window">
+    <button class="modal-close" onclick="closeLetter()">×</button>
+    <div class="modal-decoration">♡</div>
+    <div class="section-label">A personal letter</div>
+    <h2 class="modal-title">Дорогая Вика...</h2>
+    <div class="modal-line"></div>
+
+    <div class="modal-message">
+      <p>
+        Вика, когда ты написала мне в тот вечер, я подумал что ты обычная девушка которая хочет познакомится, так ещё и 13 летняя, я не думал заводить с тобой общение в целом, но бля....
+        Я не знаю как тебе удалось меня переубедить в этом, ну я и не жалуюсь ес честно, я очень рад что мы с тобой обащемся, ты правда сделала мою жизнь лучше.
+      </p>
+
+      <p>
+        Поэтому я решил создать для тебя этот маленький
+        уголок, в котором каждая деталь посвящена тебе.
+      </p>
+
+      <p>
+        Желаю тебе побольше счастливых моментов
+        Чтобы Олечка не ставила двояки, да и в целом все учителя
+      </p>
+
+      <p>
+      Знаешь, раньше у меня были мечты совсем другие, но сейчас я мечтаю о том, чтобы мы наконец то перестали друг друга стеснятся и будем каждый день общаться как и в живую, так и по переписке
+      мне правда нравится с тобой общатся, спасибо что ты есть
+    </p>
+       
+    </div>
+
+    <div class="modal-signature">
+      С теплом и особенным отношением ♡
+    </div>
+    <div class="modal-bottom">MADE ESPECIALLY FOR VIKA</div>
+  </div>
+</div>
+
+<!-- COMPLIMENTS -->
+
+<section class="compliments" id="compliments">
+  <div class="reveal">
+    <div class="section-label">Things worth remembering</div>
+    <h2 class="section-title">Ты — это...</h2>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🌷</div>
+        <h3>Красота</h3>
+        <p>
+          Я тебе уже говорил что для меня нет красивее человека чем ты?
+          Вроде говорил, но ещё раз скажу что ты самая красивая!
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">✨</div>
+        <h3>Особенность</h3>
+        <p>
+          Я видел многих девушек, но все они скучные по сравнению с тобой
+        
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🤍</div>
+        <h3>Тепло</h3>
+        <p>
+          То самое приятное чувство,
+          которое остаётся после хорошего общения.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- QUEST -->
+
+<section class="quest-section" id="quest">
+  <div class="reveal">
+    <div class="section-label">A little challenge for you</div>
+    <h2 class="section-title">Квест для Вики ♡</h2>
+
+    <p class="subtitle" style="margin-bottom:40px">
+      10 ВОПРОСОВ · 1 ОСОБЕННЫЙ ЧЕЛОВЕК
+    </p>
+
+    <div class="quest-container">
+      <div id="questGame">
+        <div class="quest-progress">
+          <div class="quest-progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="quest-number" id="questionNumber">
+          QUESTION 01 / 10
+        </div>
+
+        <h3 class="quest-question" id="questionText">
+          Готова начать своё маленькое приключение?
+        </h3>
+
+        <div class="quest-answers" id="answers"></div>
+
+        <div class="quest-custom">
+          <input id="customAnswer" type="text" maxlength="180" placeholder="Или напиши свой вариант ответа..." aria-label="Свой вариант ответа">
+          <button type="button" class="main-btn" onclick="submitCustomAnswer()">Отправить ответ ♡</button>
+        </div>
+
+        <div class="quest-hint">Выбери ответ, который тебе ближе, или напиши свой ♡</div>
+      </div>
+
+      <div class="quest-finish" id="questFinish">
+        <div style="font-size:55px">🌷</div>
+        <h3>Ты справилась!</h3>
+        <p>
+          Вот и закончился наш маленький квест.
+          <br><br>
+          Надеюсь, эта игра подарила тебе несколько приятных эмоций.
+          <br><br>
+          Спасибо, что прошла его, Вика!
+        </p>
+
+        <div style="font-family:'Great Vibes',cursive;font-size:35px;color:#a66c7b;margin-top:25px;">
+          Это было для тебя ♡
+        </div>
+
+        <div id="questResults" class="quest-results"></div>
+
+        <button class="main-btn" onclick="restartQuest()">
+          Пройти ещё раз
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="reveal">
+    <div class="section-label">Just for you</div>
+    <h2>Для Вики</h2>
+    <div class="script">С любовью к прекрасным моментам ♡</div>
+    <p class="subtitle">
+      С ОСОБЕННЫМ ОТНОШЕНИЕМ К ТЕБЕ ОТ ОЛЭГА, САЙТ ДЕЛАЛ 10 ДНЕЙ ПРИМЕРНО, ДОЛГО ЧЕТА, НО НАДЕЮСЬ ТЕБЕ ПОНРАВИЛОСЬ!
+    </p>
+    <a href="#" class="main-btn"
+       onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+      В начало ↑
+    </a>
+  </div>
+</section>
+
+<footer>Made with love ♡ For Vika</footer>
+
+<script>
+
+// LETTER
+
+function openLetter() {
+  document.getElementById('letterModal').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLetter() {
+  document.getElementById('letterModal').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function closeOutside(event) {
+  if (event.target.id === 'letterModal') closeLetter();
+}
+
+document.addEventListener('keydown', function(event) {
+  if (event.key === 'Escape') closeLetter();
+});
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, {threshold: 0.10, rootMargin: '0px 0px -7% 0px'});
+
+document.querySelectorAll('.reveal').forEach(el => {
+  observer.observe(el);
+});
+
+// FALLING PETALS
+
+function createPetal() {
+  const petal = document.createElement('div');
+
+  petal.className = 'petal';
+  petal.textContent = Math.random() > .5 ? '♡' : '✿';
+  petal.style.left = Math.random() * 100 + 'vw';
+  petal.style.fontSize = (12 + Math.random() * 15) + 'px';
+  petal.style.color = Math.random() > .5 ? '#d99aa8' : '#c9a5aa';
+  petal.style.animationDuration = (7 + Math.random() * 7) + 's';
+
+  document.body.appendChild(petal);
+
+  setTimeout(() => petal.remove(), 15000);
+}
+
+setInterval(createPetal, 900);
+
+// INTERACTIVE SURPRISE WHEEL
+
+const surprises = [
+  {
+    icon: "💌",
+    title: "Письмо для Вики",
+    text: "Тебя ждёт маленькое личное послание.",
+    extra: "Вика, никогда не забывай, насколько ты замечательный человек. Пусть у тебя всегда будут причины улыбаться. ♡"
+  },
+  {
+    icon: "🌷",
+    title: "Цветочный комплимент",
+    text: "Сегодня ты официально заслужила букет комплиментов.",
+    extra: "Если бы хорошее настроение можно было собрать в букет, он определённо был бы посвящён тебе."
+  },
+  {
+    icon: "🎧",
+    title: "Музыкальный момент",
+    text: "Время включить любимую песню!",
+    extra: "Твоё задание: включить любимую музыку и хотя бы на несколько минут забыть обо всех заботах."
+  },
+  {
+    icon: "⭐",
+    title: "Звезда удачи",
+    text: "Сегодня удача на твоей стороне.",
+    extra: "Загадай небольшое желание. Пусть оно обязательно исполнится в подходящий момент."
+  },
+  {
+    icon: "😂",
+    title: "Улыбка обязательна",
+    text: "Колесо требует от тебя немного хорошего настроения!",
+    extra: "Срочное распоряжение: улыбнуться, вспомнить что-нибудь смешное и не позволять плохому настроению портить день."
+  },
+  {
+    icon: "🎁",
+    title: "Секретный подарок",
+    text: "Для тебя приготовлен маленький сюрприз.",
+    extra: "Твой подарок — напоминание о том, что даже самые обычные дни могут становиться особенными."
+  },
+  {
+    icon: "☀️",
+    title: "Солнечный день",
+    text: "Пусть сегодняшний день будет особенно хорошим.",
+    extra: "Желаю тебе приятных новостей, добрых людей рядом и множества маленьких поводов для счастья."
+  },
+  {
+    icon: "🤍",
+    title: "Тёплые слова",
+    text: "Есть кое-что, что тебе стоит услышать.",
+    extra: "Ты заслуживаешь уважения, заботы и искреннего отношения. Не забывай об этом."
+  }
+];
+
+let wheelRotation = 0;
+let wheelSpinning = false;
+let currentSurprise = null;
+
+function spinWheel() {
+  if (wheelSpinning) return;
+
+  wheelSpinning = true;
+  currentSurprise = null;
+
+  const button = document.getElementById('spinButton');
+  const wheel = document.getElementById('wheelElement');
+  const result = document.getElementById('wheelResult');
+  const extra = document.getElementById('wheelExtra');
+
+  button.disabled = true;
+  button.textContent = 'Колесо крутится...';
+
+  result.classList.remove('show');
+  extra.classList.remove('show');
+
+  document.getElementById('openSurpriseButton').style.display = 'inline-block';
+
+  const selected = Math.floor(Math.random() * surprises.length);
+
+  const sectorCenter = selected * 45 + 22.5;
+  const targetAngle = (360 - sectorCenter + 360) % 360;
+
+  const currentAngle = wheelRotation % 360;
+  const correction = (targetAngle - currentAngle + 360) % 360;
+
+  wheelRotation += 5 * 360 + correction;
+
+  wheel.style.transform = `rotate(${wheelRotation}deg)`;
+
+  setTimeout(() => {
+    currentSurprise = surprises[selected];
+
+    document.getElementById('resultIcon').textContent =
+      currentSurprise.icon;
+
+    document.getElementById('resultTitle').textContent =
+      currentSurprise.title;
+
+    document.getElementById('resultText').textContent =
+      currentSurprise.text;
+
+    result.classList.add('show');
+
+    button.disabled = false;
+    button.textContent = 'Крутить ещё раз ♡';
+
+    wheelSpinning = false;
+  }, 5100);
+}
+
+function openWheelSurprise() {
+  if (!currentSurprise) return;
+
+  document.getElementById('extraText').textContent =
+    currentSurprise.extra;
+
+  document.getElementById('wheelExtra').classList.add('show');
+
+  document.getElementById('openSurpriseButton').style.display = 'none';
+}
+
+// VIKA'S QUEST
+
+const questions = [
+  {
+    question: "Что бы ты хотела изменить во мне?",
+    answers: [
+      "Ничего",
+      "Много чего но боюсь сказать",
+    ]
+  },
+  {
+    question: "Что тебе больше всего запомнилось за время нашего общения?",
+    answers: [
+      "Ничего",
+      "Мы недостаточно долго общаемся чтобы что-то запомнить",
+    ]
+  },
+  {
+    question: "Моё присутствие рядом с тобой в последнее время помогает тебе меньше стыдится?",
+    answers: [
+      "Нет",
+      "Да",
+    ]
+  },
+  {
+    question: "Хочешь ли ты чтобы я постоянно делал тебе такие сюрпризы? (Мне не сложно для тебя, правда)",
+    answers: [
+      "Нет",
+      "Да",
+    ]
+  },
+  {
+    question: "Ты грязнулька или чистюлька? (У меня не было идей бля, знаю, упоротый вопрос)",
+    answers: [
+      "Грязнулька",
+      "Чистюлька",
+      "Не хочу отвечать"
+    ]
+  },
+  {
+    question: "Какой цвет тебе больше нравится? (Я знаю, я спрашивал, но я не услышал ответа)",
+    answers: [
+      "Нежно-розовый 🌷",
+      "Белый 🤍",
+      "Чёрный 🖤",
+      "Бурдовый"
+    ]
+  },
+  {
+    question: "Что важнее всего в людях?",
+    answers: [
+      "Честность",
+      "Чувство юмора",
+      "Забота",
+      "Красота",
+      "Доброта"
+    ]
+  },
+  {
+    question: "Если я тебе и правда нравлюсь (Если нет то не отвечай) то что тебе во мне больше всего нравится/не нравится",
+    answers: [
+      "Ничего",
+    ]
+  },
+  {
+    question: "Хочешь ли ты и дальше продолжать общение со мной?",
+    answers: [
+      "Нет",
+      "Да",
+      "Нет конечно, ты даун"
+      
+    ]
+  },
+  {
+    question: "Ну что, Вика, понравился тебе этот квест? (Скинь скрин результата, посмотрю что ты там ответила )) )",
+    answers: [
+      "Да ",
+      "Это было мило ",
+      "Хочу продолжение! ",
+      "Не делай больше такую херь"
+    ]
+  }
+];
+
+let currentQuestion = 0;
+let userAnswers = [];
+
+
+/* ПОКАЗ ВОПРОСА */
+
+function showQuestion() {
+  const q = questions[currentQuestion];
+
+  document.getElementById('questionNumber').textContent =
+    `QUESTION ${String(currentQuestion + 1).padStart(2, '0')} / 10`;
+
+  document.getElementById('questionText').textContent = q.question;
+
+  document.getElementById('progressBar').style.width =
+    (currentQuestion / questions.length * 100) + '%';
+
+  const answersContainer = document.getElementById('answers');
+  answersContainer.innerHTML = '';
+
+  const input = document.getElementById('customAnswer');
+  input.value = '';
+  input.disabled = false;
+  input.placeholder = 'Или напиши свой вариант ответа...';
+
+  document.querySelector('.quest-custom button').disabled = false;
+
+  q.answers.forEach(answer => {
+    const button = document.createElement('button');
+
+    button.className = 'quest-answer';
+    button.textContent = answer;
+    button.type = 'button';
+
+    button.addEventListener('click', () => {
+      selectAnswer(answer, button);
+    });
+
+    answersContainer.appendChild(button);
+  });
+}
+
+
+/* ВЫБОР ГОТОВОГО ОТВЕТА */
+
+function selectAnswer(answer, button) {
+  userAnswers[currentQuestion] = answer;
+
+  document.querySelectorAll('.quest-answer').forEach(btn => {
+    btn.disabled = true;
+  });
+
+  document.getElementById('customAnswer').disabled = true;
+  document.querySelector('.quest-custom button').disabled = true;
+
+  button.classList.add('selected');
+
+  nextQuestion();
+}
+
+
+/* СОБСТВЕННЫЙ ОТВЕТ */
+
+function submitCustomAnswer() {
+  const input = document.getElementById('customAnswer');
+  const answer = input.value.trim();
+
+  if (!answer) {
+    input.placeholder = 'Напиши что-нибудь сначала ♡';
+    input.focus();
+    return;
+  }
+
+  userAnswers[currentQuestion] = answer;
+
+  document.querySelectorAll('.quest-answer').forEach(btn => {
+    btn.disabled = true;
+  });
+
+  input.disabled = true;
+  document.querySelector('.quest-custom button').disabled = true;
+
+  nextQuestion();
+}
+
+
+/* ПЕРЕХОД К СЛЕДУЮЩЕМУ ВОПРОСУ */
+
+function nextQuestion() {
+  setTimeout(() => {
+    currentQuestion++;
+
+    if (currentQuestion < questions.length) {
+      showQuestion();
+    } else {
+      finishQuest();
+    }
+  }, 450);
+}
+
+
+/* ЗАВЕРШЕНИЕ КВЕСТА */
+
+function finishQuest() {
+  document.getElementById('questGame').style.display = 'none';
+  document.getElementById('questFinish').style.display = 'block';
+
+  document.getElementById('progressBar').style.width = '100%';
+
+  const results = document.getElementById('questResults');
+  results.innerHTML = '<h4 style="margin-bottom:15px;color:#98566c">Твои ответы ♡</h4>';
+
+  userAnswers.forEach((answer, index) => {
+    const item = document.createElement('p');
+
+    item.textContent = `${index + 1}. ${answer}`;
+
+    results.appendChild(item);
+  });
+}
+
+
+/* ПОВТОРНОЕ ПРОХОЖДЕНИЕ */
+
+function restartQuest() {
+  currentQuestion = 0;
+  userAnswers = [];
+
+  document.getElementById('questGame').style.display = 'block';
+  document.getElementById('questFinish').style.display = 'none';
+
+  showQuestion();
+}
+
+showQuestion();
+
+</script>
+
+</body>
+</html>
